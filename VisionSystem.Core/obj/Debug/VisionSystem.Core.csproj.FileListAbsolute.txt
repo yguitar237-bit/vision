@@ -1,0 +1,6 @@
+D:\chengxu\VisionSystem\VisionSystem.Core\bin\Debug\VisionSystem.Core.dll
+D:\chengxu\VisionSystem\VisionSystem.Core\bin\Debug\VisionSystem.Core.pdb
+D:\chengxu\VisionSystem\VisionSystem.Core\obj\Debug\VisionSystem.Core.csproj.AssemblyReference.cache
+D:\chengxu\VisionSystem\VisionSystem.Core\obj\Debug\VisionSystem.Core.csproj.CoreCompileInputs.cache
+D:\chengxu\VisionSystem\VisionSystem.Core\obj\Debug\VisionSystem.Core.dll
+D:\chengxu\VisionSystem\VisionSystem.Core\obj\Debug\VisionSystem.Core.pdb

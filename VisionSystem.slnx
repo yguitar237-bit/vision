@@ -1,0 +1,27 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="VisionSystem.Camera/VisionSystem.Camera.csproj" Id="a64be5b3-95ae-4400-bd45-670222b7a04a">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="VisionSystem.Common/VisionSystem.Common.csproj" Id="2c55eaa3-7bdf-446a-9be5-807dfed5ccfe">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="VisionSystem.Core/VisionSystem.Core.csproj" Id="e8a8fd9b-1a02-411f-9101-28be46178e45">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="VisionSystem.Halcon/VisionSystem.Halcon.csproj" Id="0d15e7fb-5e26-4638-86ad-328dd64e1c0e">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="VisionSystem.Runtime/VisionSystem.Runtime.csproj" Id="5ccf26c8-73af-4625-9074-a873a68d133e">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="VisionSystem.Storage/VisionSystem.Storage.csproj" Id="47f6d857-4d49-4460-bdc0-2c1cff5d1a85">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="VisionSystem.WinForms/VisionSystem.WinForms.csproj" Id="527d01aa-1506-4e14-b59a-38f443623a5f">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
